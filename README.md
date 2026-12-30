@@ -2,7 +2,7 @@
 
 Jogo de tiro em primeira pessoa, original, em português. Continua a história do primeiro Rupture Line, mas é um jogo separado: dá para jogar sem ter jogado o outro.
 
-**Versão atual: 1.5** (30/12/2026)
+**Versão atual: 1.5** (atualizada na noite de 30/12/2026; quem baixou antes deve baixar de novo)
 
 ## Baixar
 
@@ -17,6 +17,8 @@ Jogo de tiro em primeira pessoa, original, em português. Continua a história d
 - **4 contra 4** com 11 modos e 7 arenas, com ou sem bots. Tem replay da morte, melhor jogada da partida, patentes e prêmios por sequência: radar, drone e ataque aéreo.
 - **Zumbis (Sinal Morto):** ondas sem fim em 3 lugares, com portas, armas, doses, caixa surpresa e chefe. Sozinho ou em até 4 pessoas.
 - **Passe de batalha** que se renova todo mês: cumpra missões, junte emblemas e ganhe skins, roupas e personagens. Tem trilha grátis e trilha Elite, liberada com créditos ganhos jogando.
+- **Personagem do seu jeito:** cabeça, peito, perna, pé e acessórios trocam separados. Tem danças e emojis para usar na partida.
+- **Amigos:** código próprio, pedido de amizade e convite. Com quem está em outra casa, o convite vai pelo WhatsApp.
 - **Campo de treino** para testar as armas e acertar a sensibilidade.
 - **Última Linha:** resista às ondas em 4 mapas, em até 4 pessoas.
 - **32 armas**, com skins e peças que você ganha jogando. Nada custa dinheiro de verdade.
