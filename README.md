@@ -22,6 +22,7 @@ Jogo de tiro em primeira pessoa, original, em português. Continua a história d
 - **Campo de treino** para testar as armas e acertar a sensibilidade.
 - **Última Linha:** resista às ondas em 4 mapas, em até 4 pessoas.
 - **32 armas**, com skins e peças que você ganha jogando. Nada custa dinheiro de verdade.
+- **Camuflagens por desafio, ranqueada e falas rápidas**: missões para cada arma, divisões do Bronze à Lenda e avisos com voz para o time.
 
 ## Instalar no computador
 
