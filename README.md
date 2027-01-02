@@ -2,18 +2,18 @@
 
 Jogo de tiro em primeira pessoa, original, em português. Continua a história do primeiro Rupture Line, mas é um jogo separado: dá para jogar sem ter jogado o outro.
 
-**Versão atual: 1.5** (atualizada na noite de 30/12/2026; quem baixou antes deve baixar de novo)
+**Versão atual: 1.6**
 
 ## Baixar
 
-- **Computador (Windows 10 ou 11):** [Rupture-Line-2-1.5-Windows.zip](https://github.com/Erik221821/rupture-line-2/releases/download/v1.5/Rupture-Line-2-1.5-Windows.zip)
-- **Celular Android:** [Rupture-Line-2-1.5-Android.apk](https://github.com/Erik221821/rupture-line-2/releases/download/v1.5/Rupture-Line-2-1.5-Android.apk)
+- **Computador (Windows 10 ou 11):** [Rupture-Line-2-1.6-Windows.zip](https://github.com/Erik221821/rupture-line-2/releases/download/v1.6/Rupture-Line-2-1.6-Windows.zip)
+- **Celular Android:** [Rupture-Line-2-1.6-Android.apk](https://github.com/Erik221821/rupture-line-2/releases/download/v1.6/Rupture-Line-2-1.6-Android.apk)
 
 **Para jogar junto, todos precisam ter a mesma versão do Rupture Line 2.** Ele não entra em sala do primeiro jogo.
 
 ## O que tem
 
-- **Campanha com 7 missões**, do Rio de Janeiro à Patagônia, com cenas, vozes e legendas. Sozinho ou em até 4 pessoas.
+- **Campanha com 14 missões em dois atos**, do Rio de Janeiro à Patagônia e de Santos ao Maranhão, com cenas, vozes e legendas. Sozinho ou em até 4 pessoas.
 - **4 contra 4** com 11 modos e 7 arenas, com ou sem bots. Tem replay da morte, melhor jogada da partida, patentes e prêmios por sequência: radar, drone e ataque aéreo.
 - **Zumbis (Sinal Morto):** ondas sem fim em 3 lugares, com portas, armas, doses, caixa surpresa e chefe. Sozinho ou em até 4 pessoas.
 - **Passe de batalha** que se renova todo mês: cumpra missões, junte emblemas e ganhe skins, roupas e personagens. Tem trilha grátis e trilha Elite, liberada com créditos ganhos jogando.
@@ -21,7 +21,7 @@ Jogo de tiro em primeira pessoa, original, em português. Continua a história d
 - **Amigos:** código próprio, pedido de amizade e convite. Com quem está em outra casa, o convite vai pelo WhatsApp.
 - **Campo de treino** para testar as armas e acertar a sensibilidade.
 - **Última Linha:** resista às ondas em 4 mapas, em até 4 pessoas.
-- **32 armas**, com skins e peças que você ganha jogando. Nada custa dinheiro de verdade.
+- **27 armas**, com skins e peças que você ganha jogando. Nada custa dinheiro de verdade.
 - **Camuflagens por desafio, ranqueada e falas rápidas**: missões para cada arma, divisões do Bronze à Lenda e avisos com voz para o time.
 
 ## Instalar no computador
